@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Miss Doçura | Café, padaria e confeitaria em Manaus</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--vin:#4a1626;--rosa:#f0b9c4;--rosa2:#f8dde2;--creme:#fdf4ea;--ouro:#c9893f;--tx:#3a1420}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 'Nunito Sans',sans-serif;color:var(--tx);background:var(--creme)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'DM Serif Display',serif;font-weight:400;line-height:1.02}
+.wrap{padding:0 22px;max-width:1160px;margin:0 auto}
+.stripe{height:26px;background:repeating-linear-gradient(90deg,var(--rosa) 0 26px,#fff 26px 52px)}
+.btn{display:inline-block;padding:16px 26px;font-weight:800;text-decoration:none;letter-spacing:.02em;background:var(--ouro);color:#2a0d16;border-radius:4px}
+.btn.l{background:transparent;color:#fff;border:2px solid var(--rosa)}
+.rot{font-weight:800;font-size:13px;letter-spacing:.18em;text-transform:uppercase}
+/* topo */
+.topo{background:var(--vin);color:#fff;display:grid;grid-template-columns:minmax(0,1fr)}
+.topo .foto{aspect-ratio:1/1;overflow:hidden}.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:40px 22px 56px}
+.topo .rot{color:var(--rosa)}
+.topo h1{font-size:clamp(46px,13vw,92px);margin:14px 0 18px}
+.topo h1 em{color:var(--rosa);font-style:italic}
+.topo p{font-size:19px;max-width:30em;color:#f6dfe3}
+.topo .bt{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+/* nota */
+.nota{background:var(--rosa);color:var(--vin);padding:34px 0;text-align:center}
+.nota b{font:400 64px/1 'DM Serif Display',serif;display:block}
+.nota span{font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:14px}
+/* vitrine */
+.vit{padding:76px 0 40px}
+.vit h2{font-size:clamp(38px,9vw,64px);color:var(--vin);margin:10px 0 14px}
+.vit .rot{color:#8a3b52}
+.vit .sub{max-width:34em;margin-bottom:36px}
+.it{display:grid;grid-template-columns:minmax(0,1fr);gap:0;margin-bottom:34px;background:#fff;border-bottom:6px solid var(--rosa)}
+.it .pic{aspect-ratio:4/3;overflow:hidden}.it .pic img{width:100%;height:100%;object-fit:cover}
+.it .d{padding:26px 24px 30px}
+.it h3{font-size:34px;color:var(--vin);margin-bottom:8px}
+.it p{margin-bottom:18px}
+.it a{color:var(--vin);font-weight:800;text-decoration:none;border-bottom:3px solid var(--ouro);padding-bottom:2px}
+.it:nth-child(even) .d{background:var(--vin);color:#fbe9ec}.it:nth-child(even) h3{color:var(--rosa)}.it:nth-child(even) a{color:#fff}
+/* frase */
+.frase{background:var(--rosa2);padding:84px 0;text-align:center}
+.frase p{font:italic 400 clamp(32px,8vw,60px)/1.12 'DM Serif Display',serif;color:var(--vin);max-width:16em;margin:0 auto}
+/* loja */
+.loja{padding:80px 0;background:var(--creme)}
+.loja h2{font-size:clamp(38px,9vw,64px);color:var(--vin);margin:10px 0 18px}
+.loja .rot{color:#8a3b52}
+.loja .g{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:30px}
+.loja .g .pic{overflow:hidden;aspect-ratio:4/3}.loja .g .pic.v{aspect-ratio:3/4}
+.loja .g img{width:100%;height:100%;object-fit:cover}
+.loja ul{list-style:none;margin-top:22px}.loja li{padding:14px 0;border-top:1px solid #dfb9c1;font-weight:600}
+/* galeria */
+.gal{background:var(--vin);padding:80px 0}
+.gal h2{color:#fff;font-size:clamp(36px,9vw,60px);margin:10px 0 28px}.gal .rot{color:var(--rosa)}
+.gal .gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gal .gr .pic{overflow:hidden;aspect-ratio:1/1}.gal .gr .pic.w{grid-column:span 2;aspect-ratio:16/9}
+.gal img{width:100%;height:100%;object-fit:cover}
+/* depoimentos */
+.dep{padding:80px 0;background:var(--creme)}
+.dep h2{font-size:clamp(36px,9vw,60px);color:var(--vin);margin:10px 0 30px}.dep .rot{color:#8a3b52}
+.dep blockquote{background:#fff;border-left:8px solid var(--rosa);padding:26px 22px;margin-bottom:20px;font-size:18px}
+.dep cite{display:block;margin-top:14px;font-style:normal;font-weight:800;color:var(--vin);font-size:14px;letter-spacing:.04em}
+/* pedido */
+.ped{background:var(--rosa);padding:80px 0;color:var(--vin)}
+.ped h2{font-size:clamp(36px,9vw,60px);margin-bottom:10px}
+.ped form{background:#fff;padding:26px 22px;margin-top:24px}
+.ped fieldset{border:0;margin-bottom:18px}.ped legend{font-weight:800;margin-bottom:12px}
+.ped fieldset label{display:block;padding:14px 16px;border:2px solid #ecc9d0;margin-bottom:10px;font-weight:600;cursor:pointer}
+.ped fieldset label:has(input[type=checkbox]:checked){background:var(--vin);color:#fff;border-color:var(--vin)}
+.ped label:has(:focus-visible){outline:3px solid var(--ouro)}
+.ped input[type=checkbox]{margin-right:10px;accent-color:var(--ouro)}
+.ped input[type=text]{width:100%;padding:14px;border:2px solid #ecc9d0;font:inherit;margin:8px 0 18px}
+.ped [data-msg]{background:var(--rosa2);padding:14px;margin-bottom:18px;font-size:16px}
+.ped [data-envia]{display:block;text-align:center;background:var(--vin);color:#fff;padding:18px;font-weight:800;text-decoration:none}
+/* duvidas */
+.duv{padding:80px 0;background:var(--creme)}
+.duv h2{font-size:clamp(36px,9vw,60px);color:var(--vin);margin-bottom:26px}
+.duv details{border-top:2px solid var(--rosa);padding:20px 0}.duv summary{font-weight:800;cursor:pointer;font-size:19px;color:var(--vin)}
+.duv details p{margin-top:12px}
+/* horario */
+.hor{background:var(--vin);color:#fff;padding:80px 0 120px}
+.hor h2{font-size:clamp(36px,9vw,60px);margin-bottom:20px}.hor .rot{color:var(--rosa)}
+.hor table{width:100%;border-collapse:collapse;margin:20px 0 28px}.hor td{padding:12px 0;border-bottom:1px solid #7a3a4d}.hor td:last-child{text-align:right;font-weight:800}
+.hor address{font-style:normal;font-size:19px;margin-bottom:24px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;text-align:center;background:var(--ouro);color:#2a0d16;font-weight:800;padding:16px;text-decoration:none;border-radius:4px;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}
+@media(min-width:820px){
+ body{font-size:18px}
+ .topo{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:640px;align-items:stretch}
+ .topo .foto{aspect-ratio:auto;order:2}.topo .tx{display:flex;flex-direction:column;justify-content:center;padding:60px 6vw}
+ .it{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.it .pic{aspect-ratio:auto;min-height:420px}
+ .it:nth-child(even) .pic{order:2}.it .d{display:flex;flex-direction:column;justify-content:center;padding:40px}
+ .loja .g{grid-template-columns:1fr 1fr 1fr}
+ .gal .gr{grid-template-columns:repeat(3,minmax(0,1fr))}.gal .gr .pic.w{grid-column:span 3}
+ .dep .l{display:grid;grid-template-columns:1fr 1fr;gap:20px}.dep blockquote{margin:0}
+ .ped form{max-width:640px}.fixo{display:none}
+}
+</style></head><body>
+<header class="topo">
+ <div class="foto"><img src="img/f1.jpg" alt="Torrada com abacate e ovo, café e sanduíche na mesa" width="1200" height="675"></div>
+ <div class="tx">
+  <p class="rot" data-abre="0">Café, padaria e confeitaria · Manaus</p>
+  <h1 data-abre="1">Miss <em>Doçura</em></h1>
+  <p data-abre="2">Café da manhã, brunch e doces de vitrine na Av. Guilherme Paraense, em Adrianópolis. De segunda a sábado, a partir das 7h.</p>
+  <div class="bt" data-abre="3"><a class="btn" data-btn href="https://wa.me/5592984164694?text=Oi%2C%20Miss%20Dor%C3%A7ura!%20Vim%20pelo%20site." target="_blank" rel="noopener">Pedir pelo WhatsApp</a><a class="btn l" data-btn href="#vitrine">Ver a vitrine</a></div>
+ </div>
+</header>
+<div class="stripe"></div>
+<section class="nota"><b>4,4</b><span>nota no Google · 812 avaliações</span></section>
+
+<section class="vit" id="vitrine"><div class="wrap">
+ <p class="rot">A vitrine e a mesa</p>
+ <h2>O que sai da cozinha</h2>
+ <p class="sub">Quatro jeitos de começar a manhã ou de adoçar a tarde. Toque em pedir e a mensagem já vai pronta para o WhatsApp.</p>
+ <article class="it"><div class="pic" data-entra="foto"><img src="img/toast.jpg" alt="Torrada de pão integral com abacate e ovo" loading="lazy" width="680" height="588"></div>
+  <div class="d"><h3>Torrada com abacate e ovo</h3><p>Para quem quer um café da manhã que acorda. Tem quem diga que o abacate com torrada é uma delícia.</p><a data-btn href="https://wa.me/5592984164694?text=Oi%2C%20Miss%20Dor%C3%A7ura!%20Quero%20pedir%20a%20torrada%20com%20abacate%20e%20ovo." target="_blank" rel="noopener">Pedir esta</a></div></article>
+ <article class="it"><div class="pic" data-entra="foto"><img src="img/capa.jpg" alt="Cappuccino com arte na espuma" loading="lazy" width="1200" height="1114"></div>
+  <div class="d"><h3>Cappuccino</h3><p>Cafés e cappuccinos diversos, para a pausa da manhã ou da tarde.</p><a data-btn href="https://wa.me/5592984164694?text=Oi%2C%20Miss%20Dor%C3%A7ura!%20Quero%20pedir%20um%20cappuccino." target="_blank" rel="noopener">Pedir este</a></div></article>
+ <article class="it"><div class="pic" data-entra="foto"><img src="img/bolos.jpg" alt="Vitrine de bolos e tortas" loading="lazy" width="1200" height="729"></div>
+  <div class="d"><h3>Doces da vitrine</h3><p>Macarons, bolos e tortas para levar para casa ou comer ali, com um café.</p><a data-btn href="https://wa.me/5592984164694?text=Oi%2C%20Miss%20Dor%C3%A7ura!%20Quero%20ver%20os%20doces%20da%20vitrine." target="_blank" rel="noopener">Pedir estes</a></div></article>
+ <article class="it"><div class="pic" data-entra="foto"><img src="img/fol.jpg" alt="Folhado salgado com café com leite" loading="lazy" width="680" height="688"></div>
+  <div class="d"><h3>Folhado com café</h3><p>Salgado quentinho e um café com leite: o lanche de quem tem pouco tempo e muita fome.</p><a data-btn href="https://wa.me/5592984164694?text=Oi%2C%20Miss%20Dor%C3%A7ura!%20Quero%20pedir%20o%20folhado%20com%20caf%C3%A9." target="_blank" rel="noopener">Pedir este</a></div></article>
+</div></section>
+
+<section class="frase"><div class="wrap"><p data-palavras>Café quente, vitrine cheia e mesa para ficar um pouco mais.</p></div></section>
+
+<section class="loja"><div class="wrap">
+ <p class="rot">A casa</p><h2>Passa aqui, senta, fica</h2>
+ <p>Fica na Av. Guilherme Paraense, 464, em Adrianópolis. Tem mesa para o café da manhã, o brunch ou o lanche, e a vitrine de doces logo na entrada.</p>
+ <div class="g"><div class="pic" data-entra="foto"><img src="img/fach.jpg" alt="Fachada da Miss Doçura" loading="lazy" width="1200" height="675"></div><div class="pic v" data-entra="foto"><img src="img/sala.jpg" alt="Salão com balcão de doces" loading="lazy" width="675" height="1200"></div><div class="pic" data-entra="foto"><img src="img/caixas.jpg" alt="Caixas listradas da casa na vitrine" loading="lazy" width="1200" height="651"></div></div>
+ <ul><li>Segunda a sábado, das 7h às 20h</li><li>Domingo: fechado</li><li>Av. Guilherme Paraense, 464 · Adrianópolis · Manaus</li></ul>
+</div></section>
+
+<section class="gal"><div class="wrap">
+ <p class="rot">Detalhes</p><h2>Mais de perto</h2>
+ <div class="gr">
+  <div class="pic w"><img src="img/maca.jpg" alt="Macarons coloridos na vitrine" loading="lazy" width="1200" height="403"></div>
+  <div class="pic"><img src="img/xic.jpg" alt="Café com pires" loading="lazy" width="430" height="400"></div>
+  <div class="pic"><img src="img/sand.jpg" alt="Sanduíche no pão" loading="lazy" width="610" height="380"></div>
+  <div class="pic"><img src="img/cor.jpg" alt="Café com coração na espuma" loading="lazy" width="620" height="788"></div>
+  <div class="pic"><img src="img/capb.jpg" alt="Xícara de cappuccino" loading="lazy" width="1200" height="847"></div>
+  <div class="pic w"><img src="img/caixas.jpg" alt="Caixas rosa e branco listradas" loading="lazy" width="1200" height="651"></div>
+ </div></div></section>
+
+<section class="dep"><div class="wrap">
+ <p class="rot">No Google</p><h2>Quem deu 5 estrelas</h2>
+ <div class="l">
+ <blockquote>O cardápio junino está muito bom! As tortas são deliciosas.<cite>Ligia B. · no Google</cite></blockquote>
+ <blockquote>Super recomendo esse lugar para tomar uma maravilhoso café ou fazer um lanche.. Muito agradável, atendimento ótimo,  iguarias super deliciosas.<cite>Alexandre V. · no Google</cite></blockquote>
+ <blockquote>Atualmente, a Miss Doçura é meu lugar favorito para café da manhã ou brunch. Tudo é fresco, o ambiente é iluminado e me ajuda a acordar cedo, e eu adoro o cardápio. O abacate com torrada é uma delícia. O pão é muito bom. O pão com tucumã é fantástico. Pedi o Café com Leite e Canela e estava ótimo. Recomendo muito para uma mudança saudável. O restaurante fica em um quarteirão agradável do Aleixo e os garçons são simpáticos. Gostamos muito deste lugar.<cite>Les H. · no Google</cite></blockquote>
+ </div></div></section>
+
+<section class="ped"><div class="wrap">
+ <p class="rot">Monte o seu pedido</p><h2>O que vai hoje?</h2>
+ <p>Marque o que você quer e a mensagem se escreve sozinha.</p>
+ <form data-pedido="5592984164694" data-oi="Oi, Miss Doçura! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+  <fieldset><legend>Escolha à vontade</legend>
+   <label><input type="checkbox" value="torrada com abacate e ovo">Torrada com abacate e ovo</label>
+   <label><input type="checkbox" value="cappuccino">Cappuccino</label>
+   <label><input type="checkbox" value="doces da vitrine">Doces da vitrine</label>
+   <label><input type="checkbox" value="folhado com café">Folhado com café</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Miss Doçura! Vim pelo site e quero fazer um pedido.</p>
+  <a data-btn data-envia href="https://wa.me/5592984164694" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form></div></section>
+
+<section class="duv"><div class="wrap">
+ <h2>Dúvidas</h2>
+ <details><summary>Como faço o pedido?</summary><p>Monte o pedido aqui no site e envie pelo WhatsApp. A conversa abre com a mensagem pronta.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details>
+ <details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+ <details><summary>Qual o horário?</summary><p>De segunda a sábado, das 7h às 20h. Domingo a casa fica fechada.</p></details>
+ <details><summary>Onde fica?</summary><p>Av. Guilherme Paraense, 464, Adrianópolis, Manaus.</p></details>
+</div></section>
+
+<section class="hor"><div class="wrap">
+ <p class="rot">Horário e endereço</p><h2>Vem tomar um café</h2>
+ <table><tr><td>Segunda a sábado</td><td>7h às 20h</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table>
+ <address>Av. Guilherme Paraense, 464<br>Adrianópolis, Manaus - AM<br>(92) 98416-4694</address>
+ <a class="btn" data-btn href="https://wa.me/5592984164694?text=Oi%2C%20Miss%20Dor%C3%A7ura!%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</div></section>
+<a class="fixo" id="fixo" href="https://wa.me/5592984164694?text=Oi%2C%20Miss%20Dor%C3%A7ura!%20Vim%20pelo%20site." target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+<script>addEventListener('scroll',function(){document.getElementById('fixo').classList.toggle('on',scrollY>700)},{passive:true})</script>
+<script src="kit.js" defer></script>
+</body></html>
